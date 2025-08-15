@@ -5,9 +5,9 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shoaib0320" alt="Shoaib Raza" /></a> </p>
 
-- 🌱 I’m currently learning **Mern Stack Development**
+- 🌱 I’m currently Completed **Mern Stack Development**
 
-- 👨‍💻 All of my projects are available at [https://shoaib-raza-portfolio.netlify.app/)
+- 👨‍💻 All of my projects are available at [https://dev-portfolio-shoaib.vercel.app/)
 
 - 💬 Ask me about **JavaScript, ReactJs, NodeJs, Next Js, Typescript, Express Js**
 
