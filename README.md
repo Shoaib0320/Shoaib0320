@@ -7,13 +7,13 @@
 
 - 🌱 I’m currently Completed **Mern Stack Development**
 
-- 👨‍💻 All of my projects are available at [https://dev-portfolio-shoaib.vercel.app/)
+- 👨‍💻 All of my projects are available at [https://shoaibnasir.me/)
 
 - 💬 Ask me about **JavaScript, ReactJs, NodeJs, Next Js, Typescript, Express Js**
 
 - 📫 How to reach me **hafizshoaibraza180@gmail.com**
 
-- 📄 Know about my experiences [https://dev-portfolio-shoaib.vercel.app/)
+- 📄 Know about my experiences [https://shoaibnasir.me/)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
